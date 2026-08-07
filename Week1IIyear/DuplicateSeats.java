@@ -1,3 +1,5 @@
+
+
 public class DuplicateSeats {
 
     static void checkDuplicateSeats(int[] seatNumbers) {
